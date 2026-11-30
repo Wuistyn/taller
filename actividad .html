@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Encendiendo un LED</title>
+</head>
+
+<body style="background-color:#6796AA; font-family:Comic Sans MS;">
+
+  <!-- Barra superior con menú de navegación y encabezado del boceto -->
+  <div style="width:75%; background-color:#F5F5F5; margin:auto; padding:20px; border-radius:15px; box-shadow:0 0 12px black;">
+    
+    <table style="width:100%; text-align:center; border-bottom:3px solid #17324D; padding-bottom:10px;">
+      <tr>
+        <td style="width:15%; text-align:left;"><strong></strong></td>
+        <td style="width:70%;">
+          <h1 id="inicio" style="margin:0; color:#17324D; font-size:32px;">Encendiendo un LED</h1>
+        </td>
+        <td style="width:15%; text-align:right; font-size:24px;">&#9776;</td>
+      </tr>
+    </table>
+
+    <!-- Navegación rápida entre secciones de los bocetos -->
+    <p style="text-align:center; margin-top:15px;">
+      <a href="#bienvenida" style="background-color:#3F8DB0; color:white; padding:8px 14px; border-radius:10px; text-decoration:none;">Inicio / Bienvenida</a>
+      <a href="#materiales" style="background-color:#3F8DB0; color:white; padding:8px 14px; border-radius:10px; text-decoration:none;">Descripción de materiales</a>
+      <a href="#pasos" style="background-color:#3F8DB0; color:white; padding:8px 14px; border-radius:10px; text-decoration:none;">Descripción de Pasos</a>
+      <a href="#actividad" style="background-color:green; color:white; padding:8px 14px; border-radius:10px; text-decoration:none;">Actividad</a>
+    </p>
+    <hr style="height:4px; width:90%; background-color:#3F8DB0; border:none;">
+
+    
+      <h2 style="text-align:center; font-size:24px; font-family:ALGERIAN; background-color:#3F8DB0; color:#FFFFFF; padding:6px;">Texto de Bienvenida</h2>
+      <p style="text-align:justify; color:#26354A; font-size:18px;">
+        ¡Hola y bienvenidos a nuestra actividad "Encendiendo un LED"! 
+  En este espacio aprenderemos juntos y paso a paso cómo funciona un circuito eléctrico básico. Descubrirás cómo conectar una batería, una resistencia y cables para lograr que un pequeño bombillo LED se ilumine.</p>
+
+<div id="bienvenida">
+      <p style="text-align:center">
+<img src="Gemini_Generated_Image_a5949ea5949ea594.jpg" style="width:400px;height:300px">
+</p>
+
+      <p style="text-align:center;">
+        <audio controls>
+          <source src="bienvenida.mp3" type="audio/mpeg">
+        </audio>
+      </p>
+
+      <details style="font-size:18px; margin-bottom:10px;">
+        <summary style="font-weight:bold; cursor:pointer; background-color:#3F8DB0; padding:8px; border:1px solid #17324D;">&#9658; Acordeon materiales Actividad</summary>
+        <p style="text-align:justify; color:#26354A; margin-left:15px;">
+          Para realizar la actividad necesitarás: batería, resistencia de protección, diodo LED, cables de conexión y protoboard. Puedes ver el detalle completo en la sección <a href="#materiales">Descripción de materiales</a>.
+        </p>
+      </details>
+
+      <details style="font-size:18px; margin-bottom:10px;">
+        <summary style="font-weight:bold; cursor:pointer; background-color:#3F8DB0; padding:8px; border:1px solid #17324D;">&#9658; Acordeon Pasos Actividad</summary>
+        <p style="text-align:justify; color:#26354A; margin-left:15px;">
+          El montaje se divide en 6 pasos ordenados desde la preparación de la fuente y componentes hasta la verificación del LED encendido. Consulta la sección <a href="#pasos">Descripción de Pasos</a>.
+        </p>
+      
+      </details>
+
+      <details style="font-size:18px; margin-bottom:15px;">
+        <summary style="font-weight:bold; cursor:pointer; background-color:#3F8DB0; padding:8px; border:1px solid #17324D;">&#9658; Acordeon complemento explicado</summary>
+        <p style="text-align:justify; color:#26354A; margin-left:15px;">
+          La resistencia limita la corriente eléctrica para evitar que el diodo LED se dañe por exceso de voltaje, y la polaridad correcta (+ y -) permite el flujo de corriente en el sentido adecuado.
+        </p>
+        
+      </details>
+    </div>
+    <br>
+
+    <div id="materiales">
+      <h2 style="text-align:center; font-size:26px; font-family:ALGERIAN; background-color:#3F8DB0; color:#FFFFFF; padding:8px;">Descripción de materiales</h2>
+
+      <p style="text-align:justify; color:#26354A; font-size:18px;">
+        <strong>Texto explicativo de encendiendo un led:</strong> Conocer cada componente y su función facilita armar el circuito sin errores y entender cómo circula la energía eléctrica.
+      </p>
+
+      <p style="text-align:center;">
+        <audio controls>
+          <source src="explicativo.mp3" type="audio/mpeg">
+          Tu navegador no soporta el audio en formato MPEG.
+        </audio>
+      </p>
+
+      
+      <details open style="font-size:18px; margin-bottom:10px;">
+        <summary style="font-weight:bold; cursor:pointer; background-color:#3F8DB0; padding:8px; border:1px solid #6796AA;">&#9658; Acordeón Protoboard</summary>
+        <table style="width:100%; margin-top:10px; background-color:#AFFFA1; border-radius:10px; padding:10px;">
+          <tr>
+          <p style="text-align:center">
+          <img src="PROTOBOARD.JPG" style="width:250px;height:250px">
+          </p>        
+              <audio controls style="width:190px; margin-top:8px;">
+                <source src="PROTOBOARD.mp3" type="audio/mpeg">
+              </audio>
+            </td>
+            <td style="width:55%; vertical-align:middle; padding:10px; color:black; font-size:16px;">
+              <strong>Texto:</strong> La protoboard o tablilla de pruebas permite conectar componentes electrónicos y cables sin necesidad de soldadura, organizando las conexiones por filas y columnas internas.
+            </td>
+          </tr>
+        </table>
+      </details>
+
+      <details style="font-size:18px; margin-bottom:10px;">
+        <summary style="font-weight:bold; cursor:pointer; background-color:#3F8DB0; padding:8px; border:1px solid #17324D;">&#9658; Acordeon Batería</summary>
+        <p style="text-align:justify; color:#26354A; margin-left:15px;">
+          Proporciona la energía eléctrica necesaria para alimentar el circuito.<br>
+          <p style="text-align:center">
+         <img src="BATERIA.JPG" style="width:250px;height:250px">
+         </p>
+        <p style="text-align:center;">
+        <audio controls>
+          <source src="BATERIA.mp3" type="audio/mpeg">
+      </details>
+
+      <details style="font-size:18px; margin-bottom:10px;">
+        <summary style="font-weight:bold; cursor:pointer; background-color:#3F8DB0; padding:8px; border:1px solid #17324D;">&#9658; Acordeon resistencia</summary>
+        <p style="text-align:justify; color:#26354A; margin-left:15px;">
+          Regula y limita el paso de corriente hacia el LED para protegerlo.<br>
+          <p style="text-align:center">
+           <img src="RESI.JPG" style="width:250px;height:250px">
+          </p>
+         <p style="text-align:center;">
+        <audio controls>
+          <source src="RESISTENCIA.mp3" type="audio/mpeg">
+      </details>
+
+      <details style="font-size:18px; margin-bottom:15px;">
+        <summary style="font-weight:bold; cursor:pointer; background-color:#3F8DB0; padding:8px; border:1px solid #17324D;">&#9658; Acordeon led</summary>
+        <p style="text-align:justify; color:#26354A; margin-left:15px;">
+          Diodo emisor de luz que se enciende cuando la corriente circula en la polaridad correcta.<br>
+          <p style="text-align:center">
+          <img src="LED.JPG" style="width:250px;height:250px">
+          </p>
+        <p style="text-align:center;">
+        <audio controls>
+          <source src="LED.mp3" type="audio/mpeg">
+      </details>
+      <details style="font-size:18px; margin-bottom:10px;">
+        <summary style="font-weight:bold; cursor:pointer; background-color:#3F8DB0; padding:8px; border:1px solid #17324D;">&#9658; Acordeon cables</summary>
+        <p style="text-align:justify; color:#26354A; margin-left:15px;">
+         Este conector de bateria de 9V es muy util para todo tipo de proyectos electronicos. Especialmente diseñado para su uso con la placa Arduino Uno R3 y Arduino Mega 2596 R3 que soportan alimentación hasta 9V.
+         <p style="text-align:center">
+         <img src="cables.JPG" style="width:250px;height:250px">
+         </p>
+         <p style="text-align:center;">
+        <audio controls>
+          <source src="CABLES.mp3" type="audio/mpeg">
+      </details>
+
+      <!-- Botón Actividad de la sección materiales -->
+      <p style="text-align:center;">
+        <a href="#actividad" style="background-color:green; color:white; padding:10px 24px; border-radius:12px; text-decoration:none; font-size:18px; font-weight:bold;">Actividad</a>
+      </p>
+    </div>
+    <br>
+
+   
+    <div id="pasos">
+      <h2 style="text-align:center; font-size:26px; font-family:ALGERIAN; background-color:#3F8DB0; color:#FFFFFF; padding:8px;">Descripción de Pasos</h2>
+      <h3 style="text-align:center; color:#17324D; font-size:22px;">encendiendo un led</h3>
+
+      <!-- Cuadrícula de 2 columnas x 3 filas (Primer a Sexto Paso) con tabla -->
+      <table border="1" style="width:100%; border-collapse:collapse; text-align:center; background-color:#FFFFFF;">
+        <tr style="background-color:#3F8DB0;">
+          <td style="width:50%; padding:15px; vertical-align:top;">
+            <h3>Primer Paso</h3>
+            <img src="sin título.jpg" alt=""width:180px; height:130px; border-radius:15px; box-shadow:6px 6px 6px blue;"><br>
+            <strong>Imagen 1</strong><br><br>
+            <audio controls style="width:90%;">
+              <source src="Primer Paso.mp3" type="audio/mpeg">
+              Tu navegador no soporta el audio en formato MPEG.
+            </audio>
+          </td>
+          <td style="width:50%; padding:15px; vertical-align:top;">
+            <h3>Segundo Paso</h3>
+            <img src="2.jpg" alt=""width:180px; height:130px; border-radius:15px; box-shadow:6px 6px 6px blue;"><br>
+            <strong>Imagen 2</strong><br><br>
+            <audio controls style="width:90%;">
+              <source src="Segundo Paso.mp3" type="audio/mpeg">
+              Tu navegador no soporta el audio en formato MPEG.
+            </audio>
+          </td>
+        </tr>
+
+        <tr style="background-color:#3F8DB0;">
+          <td style="width:50%; padding:15px; vertical-align:top;">
+            <h3>Tercer Paso</h3>
+            <img src="3.jpg" alt=""width:180px; height:130px; border-radius:15px; box-shadow:6px 6px 6px blue;"><br>
+            <strong>Imagen 3</strong><br><br>
+            <audio controls style="width:90%;">
+              <source src="Tercer Paso.mp3" type="audio/mpeg">
+              Tu navegador no soporta el audio en formato MPEG.
+            </audio>
+          </td>
+          <td style="width:50%; padding:15px; vertical-align:top;">
+            <h3>Cuarto Paso</h3>
+            <img src="4.jpg" alt=""width:180px; height:130px; border-radius:15px; box-shadow:6px 6px 6px blue;"><br>
+            <strong>Imagen 4</strong><br><br>
+            <audio controls style="width:90%;">
+              <source src="Cuarto Paso.mp3" type="audio/mpeg">
+              Tu navegador no soporta el audio en formato MPEG.
+            </audio>
+          </td>
+        </tr>
+
+        <tr style="background-color:#3F8DB0;">
+          <td style="width:50%; padding:15px; vertical-align:top;">
+            <h3>Quinto Paso</h3>
+            <img src="5.jpg" alt="" style="width:180px; height:130px; border-radius:15px; box-shadow:6px 6px 6px blue;"><br>
+            <strong>Imagen 5</strong><br><br>
+            <audio controls style="width:90%;">
+              <source src="Quinto Paso.mp3" type="audio/mpeg">
+              Tu navegador no soporta el audio en formato MPEG.
+            </audio>
+          </td>
+          <td style="width:50%; padding:15px; vertical-align:top;">
+            <h3>Sexto Paso</h3>
+            <img src="6.jpg" alt="" style="width:180px; height:130px; border-radius:15px; box-shadow:6px 6px 6px blue;"><br>
+            <strong>Imagen 6</strong><br><br>
+            <audio controls style="width:90%;">
+              <source src="Sexto Paso.mp3" type="audio/mpeg">
+              Tu navegador no soporta el audio en formato MPEG.
+            </audio>
+          </td>
+        </tr>
+      </table>
+      <br>
+
+      <h3 style="text-align:left; color:#17324D; font-size:22px;"></h3>
+      <p style="text-align:center;">
+        <video controls style="width:90%; max-width:560px; border-radius:15px; box-shadow:0 0 10px black;">
+          <source src="video_explicativo.mp4" type="video/mp4">
+ 
+        </video>
+      </p>
+
+      
+      <p style="text-align:center; margin-top:20px;">
+        <a id="actividad" href="https://www.tinkercad.com" target="_blank" style="background-color:green; color:white; padding:12px 28px; border-radius:15px; text-decoration:none; font-size:20px; font-weight:bold;">Actividad</a>
+      </p>
+    </div>
+    <br>
+
+    <!-- Botón Volver arriba -->
+    <p style="text-align:center;">
+      <a href="#inicio" style="background-color:#0E3FAD; color:white; padding:8px 16px; border-radius:8px; text-decoration:none;">Volver arriba &#11014</a>
+    </p>
+
+  </div>
+  <br>
+<!-- Botón Volver arriba -->
+    <p style="text-align:center;">
+      <a href="#educaplay" style="background-color:#0E3FAD; color:white; padding:8px 16px; border-radius:8px; text-decoration:none;">ir actividades</a>
+</p>
+
+
+  <p
+<br>
+<p style="text-align:center; background:#FFFFFF; color:black; font-size:15px"> &copy Creado por jayder M.O <br> Muy buena practica de diseño en la pagina web
+<br>
+<img src="https://co.creativecommons.org/wp-content/uploads/sites/27/2008/02/by-sa-270x94.png" style="width:110px">
+</p>
+</body>
+</html>
